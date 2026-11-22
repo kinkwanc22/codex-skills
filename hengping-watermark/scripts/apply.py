@@ -7,7 +7,7 @@ def apply(d,resource_dir):
     c=d['canvas_config'];w,h=c.get('width',0),c.get('height',0)
     if not w>h>0:raise ValueError('Resolve landscape canvas before adding watermark56')
     if not math.isclose(w/h,16/9,rel_tol=.01):raise ValueError('Non-16:9 landscape needs composition review')
-    donor=json.loads((ROOT/'assets/preset56-inner.json').read_text());info=json.loads((ROOT/'assets/source.json').read_text());words={'探花社交·社引系统','探花社交'}
+    donor=json.loads((ROOT/'assets/preset56-inner.json').read_text(encoding="utf-8"));info=json.loads((ROOT/'assets/source.json').read_text(encoding="utf-8"));words={'探花社交·社引系统','探花社交'}
     present=set()
     def textscan(x):
         if isinstance(x,dict):
@@ -80,4 +80,4 @@ def apply(d,resource_dir):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--input',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
     if a.input.resolve()==a.output.resolve():raise ValueError('Use independent output, not in-place draft edits')
-    a.output.parent.mkdir(parents=True,exist_ok=True);d,added=apply(json.loads(a.input.read_text()),a.output.parent/'Resources/watermark56');a.output.write_text(json.dumps(d,ensure_ascii=False,indent=2));print(json.dumps({'added':added,'output':str(a.output),'duration_us':d['duration']},ensure_ascii=False))
+    a.output.parent.mkdir(parents=True,exist_ok=True);d,added=apply(json.loads(a.input.read_text(encoding="utf-8")),a.output.parent/'Resources/watermark56');a.output.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps({'added':added,'output':str(a.output),'duration_us':d['duration']},ensure_ascii=False))
