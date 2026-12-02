@@ -1,24 +1,27 @@
 """Persistent visual-group rotation; no media or draft mutation."""
-import argparse, copy, datetime, hashlib, json, os, pathlib, sys
+import argparse, copy, datetime, hashlib, json, os, pathlib, sys, subprocess, shutil
 
 DEFAULT = '/Users/kin/工作用（同步）/千川素材文稿/.records/street_opening_rotation.json'
 
 def now():
     return datetime.datetime.now(datetime.timezone.utc).isoformat()
 
-def allocate(state, batch_id, count):
+def allocate(state, batch_id, count, eligible_ids=None):
     groups = [g for g in state['groups'] if g.get('enabled', True) and any(a.get('readable') for a in g['assets'])]
-    if count < 1 or count > len(groups):
-        raise ValueError(f'本批需要{count}组，可供不重复的启用组只有{len(groups)}组')
+    if eligible_ids is not None and not set(eligible_ids) <= {g['id'] for g in groups}:
+        raise ValueError('本模式候选组不在启用、可读的权威组中')
+    available = groups if eligible_ids is None else [g for g in groups if g['id'] in eligible_ids]
+    if count < 1 or count > len(available):
+        raise ValueError(f'本批需要{count}组，可供不重复的启用组只有{len(available)}组')
     cycle = state['cycle']; used = set(state['used_in_cycle']); chosen = []; selected = set()
     recent = set(state.get('last_batch_groups', []))
     while len(chosen) < count:
         pending = [g for g in groups if g['id'] not in used]
         if not pending:
             cycle += 1; used = set(); pending = groups
-        candidates = [g for g in pending if g['id'] not in selected]
+        candidates = [g for g in pending if g['id'] not in selected and (eligible_ids is None or g['id'] in eligible_ids)]
         if not candidates:
-            raise ValueError('当前轮剩余组与本批已选冲突，禁止提前跳轮或同批复用')
+            raise ValueError('当前轮仍有未用组，但本模式没有剩余合格候选；禁止提前跳轮或同批复用')
         def rank(g):
             tie = hashlib.sha256((batch_id + g['id']).encode()).hexdigest()
             return (g['id'] in recent, g.get('last_used_at') or '', tie)
@@ -28,7 +31,8 @@ def allocate(state, batch_id, count):
         selected.add(g['id']); used.add(g['id'])
     return {'batch_id': batch_id, 'created_at': now(), 'selections': chosen,
             'result_cycle': cycle, 'result_used_in_cycle': sorted(used),
-            'starts_cycle': state['cycle'], 'crosses_cycle': cycle != state['cycle']}
+            'starts_cycle': state['cycle'], 'crosses_cycle': cycle != state['cycle'],
+            'eligible_group_ids': sorted(eligible_ids) if eligible_ids is not None else None}
 
 def commit(state, batch_id, delivery):
     if any(h.get('batch_id') == batch_id and h.get('status') == 'committed' for h in state.get('history', [])):
@@ -43,8 +47,16 @@ def commit(state, batch_id, delivery):
         d = next((v for v in delivery if v['group_id'] == s['group_id']), None)
         if not d or not any(a['sha256'] == d['source_sha256'] for a in s['candidates']):
             raise ValueError('交付组/所选源与计划不符')
-        if not (pathlib.Path(d['draft_path']) / 'draft_content.json').is_file():
-            raise ValueError('正式后台草稿不存在')
+        if d.get('video_path'):
+            path = pathlib.Path(d['video_path'])
+            if not path.is_file() or path.stat().st_size < 1024:
+                raise ValueError('正式成片不存在或未完成')
+            probe = shutil.which('ffprobe') or '/Users/kin/.local/bin/ffprobe'
+            metadata = json.loads(subprocess.check_output([probe, '-v', 'error', '-show_entries', 'stream=codec_type:format=duration', '-of', 'json', str(path)]))
+            if float(metadata.get('format', {}).get('duration', 0)) <= 0 or not any(x.get('codec_type') == 'video' for x in metadata.get('streams', [])):
+                raise ValueError('正式成片不可读')
+        elif not (pathlib.Path(d.get('draft_path', '')) / 'draft_content.json').is_file():
+            raise ValueError('正式后台草稿或成片不存在')
     stamp = now()
     for s in selections:
         d = next(v for v in delivery if v['group_id'] == s['group_id'])
@@ -61,7 +73,7 @@ def commit(state, batch_id, delivery):
 def main():
     p = argparse.ArgumentParser(); p.add_argument('action', choices=['status', 'plan', 'commit', 'cancel'])
     p.add_argument('--state', default=DEFAULT); p.add_argument('--batch-id'); p.add_argument('--count', type=int)
-    p.add_argument('--out'); p.add_argument('--delivery'); args = p.parse_args()
+    p.add_argument('--out'); p.add_argument('--delivery'); p.add_argument('--eligible-groups', help='本模式实际复核合格组ID的JSON数组；不修改全局启用状态或绕过整轮'); args = p.parse_args()
     target = pathlib.Path(args.state)
     if not target.is_file():
         raise ValueError('权威台账不存在；不能自动初始化空台账')
@@ -86,7 +98,10 @@ def main():
                 raise ValueError('plan必须给count和out')
             if active and len(active['selections']) != args.count:
                 raise ValueError('活动计划数量不同；不能静默改计划')
-            result = active or allocate(s, args.batch_id, args.count)
+            eligible = json.loads(pathlib.Path(args.eligible_groups).read_text(encoding='utf8')) if args.eligible_groups else None
+            if active and active.get('eligible_group_ids') != (sorted(eligible) if eligible is not None else None):
+                raise ValueError('活动计划候选范围不同，先核实未交付后取消再规划')
+            result = active or allocate(s, args.batch_id, args.count, eligible)
             out = pathlib.Path(args.out)
             if out.exists() and json.loads(out.read_text(encoding='utf8')) != result:
                 raise ValueError('不能覆盖不同的计划文件')
