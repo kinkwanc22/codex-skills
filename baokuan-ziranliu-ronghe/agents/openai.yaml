@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆款自然流融合"
+  short_description: "用爆款完整骨架承载自然流内容 由Gemini生成并先交付原样稿"
+  default_prompt: "使用 $baokuan-ziranliu-ronghe，把选定爆款的完整框架套入这篇自然流内容，送 Gemini 生成，先原样给我看。"
