@@ -12,7 +12,7 @@ description: 男性向文案扩写工作流，支持1.1短模式和原有长稿�
 
 ## 1.4 原稿与换芯混合短改写
 
-指定1.4时，优先读取 [gary-14-mixed-short-rewrite](../gary-14-mixed-short-rewrite/SKILL.md)，不套普通长稿或1.1规则。原稿强点混合新增换芯点，送独立91轮副本，由Gemini自行改写到约1500中文字；原文开头锁定到自然衔接点再接模型正文，不设死上限。1.1、1.2不改。
+指定1.4时，优先读取 [gary-14-mixed-short-rewrite](../gary-14-mixed-short-rewrite/SKILL.md)，不套普通长稿或1.1规则。原稿强点混合新增换芯点，送独立91轮副本，由Gemini自行改写，字数不设固定限制、对标原文字数和讲解深度；原文开头锁定到自然衔接点再接模型正文，保留和新增部分都要讲透。1.1、1.2不改。
 
 This is the short, UI-friendly Chinese alias for the full male-facing skill:
 
