@@ -10,6 +10,10 @@ description: 男性向文案扩写工作流，支持1.1短模式和原有长稿�
 用户规定以后1系列均为短模式，当前已实现 **1.1**：指定1.1、1.1扩写或本次新短模式时，优先读取 [gary-11-short-expansion](../gary-11-short-expansion/SKILL.md)。整篇口播1000—1500中文字，包含原稿开头、固定短CTA、固定“回到刚刚的话题”转场和结尾。原稿短全文作开头，长取首段；不继承普通2.5长稿字数、长CTA或通用多版开头。未来其他1.x仅确定属于短模式，具体合同另设，不擅自虚构版本。其他明确版本仍按原路由。
 
 
+## 1.4 原稿与换芯混合短改写
+
+指定1.4时，优先读取 [gary-14-mixed-short-rewrite](../gary-14-mixed-short-rewrite/SKILL.md)，不套普通长稿或1.1规则。原稿强点混合新增换芯点，送独立91轮副本，由Gemini自行改写到约1500中文字；原文开头锁定到自然衔接点再接模型正文，不设死上限。1.1、1.2不改。
+
 This is the short, UI-friendly Chinese alias for the full male-facing skill:
 
 `/Users/kin/.codex/skills/douyin-copy-production-workflow-custom/SKILL.md`
