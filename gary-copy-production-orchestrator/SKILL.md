@@ -5,6 +5,8 @@ description: Orchestrate Gary male-account topic, knowledge-supported transplant
 
 # Gary 文案生产总控
 
+先看用户有没有明确指定扩写代号。有则按[Gary 代号路由表](../douyin-copy-production-workflow-custom/references/gary-version-routing.md)和目标合同执行，跳过本页默认选题、预换芯、2.8、按篇加提示及校准流程中与目标合同冲突的步骤。显式代号先于未指定代号的总控默认。
+
 Use this skill when the user asks to process a Gary male-account topic batch, send a batch for expansion, redo a batch after route drift, or connect knowledge-base transplant, Gemini expansion, opening matching, and acceptance.
 
 This is an orchestration layer. It does not replace the specialist skills:

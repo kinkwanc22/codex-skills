@@ -5,6 +5,8 @@ description: Short alias for the complete Douyin copy production workflow. Use f
 
 # Douyin Workflow Alias
 
+显式 Gary 男号代号先走[统一代号路由表](../douyin-copy-production-workflow-custom/references/gary-version-routing.md)。旧工作流入口仅用于无明确代号的历史链路。
+
 Immediately load and strictly follow the main skill:
 
 `C:\Users\Administrator\.codex\skills\douyin-copy-production-workflow\SKILL.md`

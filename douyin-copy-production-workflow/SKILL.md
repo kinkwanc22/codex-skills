@@ -5,6 +5,8 @@ description: Complete Douyin copy production workflow. Use for 抖音文案工�
 
 # Douyin Copy Production Workflow
 
+用户明确指定 Gary 男号代号时，按[统一代号路由表](../douyin-copy-production-workflow-custom/references/gary-version-routing.md)进入对应现行流程；不要把本页旧 AskMany 默认值套过去。
+
 Use this skill for the user's complete production loop from assistant-collected scripts to publishable long-form drafts.
 
 This skill coordinates four jobs:

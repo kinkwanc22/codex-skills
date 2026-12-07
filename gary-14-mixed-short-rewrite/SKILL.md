@@ -5,6 +5,8 @@ description: Gary 1.4原稿与换芯混合改写。用于1.4、用1.4处理、�
 
 # Gary 1.4 原稿与换芯混合改写
 
+仅执行明确选中的 1.4 路线（[代号路由](../douyin-copy-production-workflow-custom/references/gary-version-routing.md)）；共用 91 轮母本不代表跟 2.1 共用原稿输入、开头、正文编排或验收。
+
 2026-12-07用户认可并命名。独立运行，1.1、1.2及其他长稿模式不改。本页覆盖通用流程的固定CTA、多开头、长稿篇幅及Codex顺稿要求。
 
 ## 原稿与换芯混合
