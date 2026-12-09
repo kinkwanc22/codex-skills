@@ -1,0 +1,4 @@
+interface:
+  display_name: "短竖屏自然流"
+  short_description: "按手改母版制作短竖屏自然流，开场直接衔接正文单图，保留双语字幕与固定包装"
+  default_prompt: "使用 $duan-shuping-ziranliu 按短竖屏自然流手改标准处理这份文稿并检查剪映草稿。"
