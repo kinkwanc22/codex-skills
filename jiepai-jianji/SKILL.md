@@ -222,3 +222,7 @@ python ".\scripts\make_street_cut_video.py" `
 - A high match ratio is helpful but not mandatory. For rough production, `base` may be acceptable; for tighter sentence endings, rerun transcription with `medium` or `large-v3`.
 - Keep deliverables in the current thread's `outputs/` folder unless the user asks for another destination.
 - Keep generated caches such as `__pycache__` out of the skill package when preparing a clean version.
+
+## 竖屏 AI 字幕居中（2026-12-10 用户标准）
+
+所有竖屏 AI 混剪，包括普通版和预设字幕版，字幕整体默认置于画面中央，同时水平居中；1080×1920 以 (540,960) 附近为整组中心。双语字幕作为一组居中排列，英文紧随中文下方。预设保留字体、颜色、内部相对排版和动画，调整整组位置，不再继承靠底字幕坐标。横屏及其他真人模式不因这项规则自动调整。
