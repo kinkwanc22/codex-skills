@@ -1,0 +1,623 @@
+{
+  "date": "2026-12-12",
+  "source_thread": "01a0cbfb-20c5-7e63-b45e-b2d526a1b314",
+  "source_title": "千川制作总控",
+  "skills": [
+    "jiepai-jianji",
+    "kaitou-hunjian",
+    "shuping-ai-yushe-hunjian",
+    "qianchuan-shuping-hunjian",
+    "shuping-bendi-hunjian",
+    "shuping-qianchuan",
+    "hengban-ziranliu",
+    "shuping-ziranliu",
+    "juqing-kaitou-ai-hunjian",
+    "avatar-qianchuan",
+    "baokuan-fuke-qianchuan",
+    "juqing-kaitou-qianchuan-zhuanchang",
+    "hengping-fixed-packaging",
+    "hengping-watermark",
+    "qianchuan-copy-standard",
+    "xiangongyun-tts",
+    "video-subtitle",
+    "srt-aligner",
+    "gemini-framework-compress",
+    "ziranliu-gai-qianchuan",
+    "duangao-youhua",
+    "baokuan-ziranliu-ronghe",
+    "baokuan-ronghe-diedai",
+    "qianchuan-hook-continuation",
+    "humanize-copy"
+  ],
+  "files": [
+    {
+      "path": "references/source-skills/jiepai-jianji/SKILL.md",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/SKILL.md",
+      "sha256": "a5203fe43589de15079e22ae2ac1cd622b60c9421b8dfe6d3e0993b40fb7dc63"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/SKILL.md.bak-20260623",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/SKILL.md.bak-20260623",
+      "sha256": "60e91608473ed1e7d924b9e2a7ab752e7fc9b2a5d2e5da38a2d6e2dc788005b3"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/agents/openai.yaml",
+      "sha256": "b33e1b90a200663e0692bae5e1ad02853fd540927d2c2b6d65e42fd7f56ce793"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/references/ai-source-cooldown.md",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/references/ai-source-cooldown.md",
+      "sha256": "baf14a45692d8368bdfe8a400ab8a1e561113c0cc81d2ae606a9c48067fc4013"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/references/opening-rotation.md",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/references/opening-rotation.md",
+      "sha256": "e32eeb635134b1d86b1ed53189f68e2efe913f08c0ce6934a2ff45dc477c5a0d"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/scripts/ai_source_cooldown.py",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/scripts/ai_source_cooldown.py",
+      "sha256": "972e3f838309ec70eba257eb7873292a3b59536d93e69b159d53a68715e779de"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/scripts/make_street_cut_video.py",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/scripts/make_street_cut_video.py",
+      "sha256": "f67de5596112e4bd31c1b379d8faaa0a7c1c46f55cf1d3d3ab590811b8992e43"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/scripts/opening_rotation.py",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/scripts/opening_rotation.py",
+      "sha256": "ff3c8fce7010c16633882792f01e94aef2e358ccefd9802aa6cbd5226772f043"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/scripts/test_opening_rotation.py",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/scripts/test_opening_rotation.py",
+      "sha256": "65d1f2c8a87b756590cec6dd9f5485e60b6431842ef39573af81a3b1cae83c77"
+    },
+    {
+      "path": "references/source-skills/jiepai-jianji/scripts/transcribe_words.py",
+      "source": "/Users/kin/.codex/skills/jiepai-jianji/scripts/transcribe_words.py",
+      "sha256": "81f1e027f75817f3a41151cf49f8c2a209058e926c33b08c3afe1075a69e55d2"
+    },
+    {
+      "path": "references/source-skills/kaitou-hunjian/SKILL.md",
+      "source": "/Users/kin/.codex/skills/kaitou-hunjian/SKILL.md",
+      "sha256": "a629afb242e0a3a75900f44d0241f7d8a1ab1beeb3279f7bd9c219018ebecd88"
+    },
+    {
+      "path": "references/source-skills/kaitou-hunjian/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/kaitou-hunjian/agents/openai.yaml",
+      "sha256": "8e84a577eac117cdc9928101d215796dae2a958102223a1dcff60d047b9429be"
+    },
+    {
+      "path": "references/source-skills/kaitou-hunjian/references/verified-baseline.md",
+      "source": "/Users/kin/.codex/skills/kaitou-hunjian/references/verified-baseline.md",
+      "sha256": "2119f0799a3bab2f728b50e204824dded751646fef30d4a1435258537e1a2b3d"
+    },
+    {
+      "path": "references/source-skills/shuping-ai-yushe-hunjian/SKILL.md",
+      "source": "/Users/kin/.codex/skills/shuping-ai-yushe-hunjian/SKILL.md",
+      "sha256": "3f91ac40ea0adc795992144039a6ba711155170a41470285d0f2d66f64e907b7"
+    },
+    {
+      "path": "references/source-skills/shuping-ai-yushe-hunjian/references/build.md",
+      "source": "/Users/kin/.codex/skills/shuping-ai-yushe-hunjian/references/build.md",
+      "sha256": "be9c3f7862cf556ea656a72cca3e31600b81ede0197ef236b3b197773d298fa0"
+    },
+    {
+      "path": "references/source-skills/qianchuan-shuping-hunjian/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-shuping-hunjian/SKILL.md",
+      "sha256": "bcd9518baf666f01c71efa218a89f9a6c0a36cb9316487e613d7665ebebc8d95"
+    },
+    {
+      "path": "references/source-skills/qianchuan-shuping-hunjian/references/build.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-shuping-hunjian/references/build.md",
+      "sha256": "ec2ce8e4c6bad9dec095cf159ee5263d6433d75a22ed903bd50be51424174291"
+    },
+    {
+      "path": "references/source-skills/qianchuan-shuping-hunjian/references/presets.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-shuping-hunjian/references/presets.md",
+      "sha256": "46025481103dee3e83dcfe4cc920bd89051c051f45ef2b80b9cd3568985bf29b"
+    },
+    {
+      "path": "references/source-skills/qianchuan-shuping-hunjian/scripts/build_draft.py",
+      "source": "/Users/kin/.codex/skills/qianchuan-shuping-hunjian/scripts/build_draft.py",
+      "sha256": "5b9cee1cf6fd0034987bb329be95a5105a409fcbe37e03e15fc3e2393e1668d7"
+    },
+    {
+      "path": "references/source-skills/shuping-bendi-hunjian/SKILL.md",
+      "source": "/Users/kin/.codex/skills/shuping-bendi-hunjian/SKILL.md",
+      "sha256": "46bb6c07bb77768ed6cfbb4121432c3bc5f5fc5ff78ae3d20ad9d4bc17baccad"
+    },
+    {
+      "path": "references/source-skills/shuping-bendi-hunjian/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/shuping-bendi-hunjian/agents/openai.yaml",
+      "sha256": "d517a5eca43aa0d9e3d9bb4eb212489f07cd6d967516c09a9b3ec70ec97129d7"
+    },
+    {
+      "path": "references/source-skills/shuping-bendi-hunjian/references/reference-draft.md",
+      "source": "/Users/kin/.codex/skills/shuping-bendi-hunjian/references/reference-draft.md",
+      "sha256": "7b0cadfefcd2e2e307fe4a07498ce2a0428f46dd6dae9dccadfb45a317436023"
+    },
+    {
+      "path": "references/source-skills/shuping-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/shuping-qianchuan/SKILL.md",
+      "sha256": "830b0d16a0fc861de58e63fd0ec60f99b9f798441725b65a7b56365883599764"
+    },
+    {
+      "path": "references/source-skills/shuping-qianchuan/references/accepted-cta-mother.md",
+      "source": "/Users/kin/.codex/skills/shuping-qianchuan/references/accepted-cta-mother.md",
+      "sha256": "469e4921376be88d3c2d567ad13997adf316f69c1fb4a64c3cc23b35fa40a7b1"
+    },
+    {
+      "path": "references/source-skills/hengban-ziranliu/SKILL.md",
+      "source": "/Users/kin/.codex/skills/hengban-ziranliu/SKILL.md",
+      "sha256": "1795612f4671025ea0c34b6904ff249914082ccc28074c56d2315d036d82d591"
+    },
+    {
+      "path": "references/source-skills/shuping-ziranliu/SKILL.md",
+      "source": "/Users/kin/.codex/skills/shuping-ziranliu/SKILL.md",
+      "sha256": "863f4038534638ca47d1c5c6642d1e48de0a39cb0c9ab4d2af401184ffc2141b"
+    },
+    {
+      "path": "references/source-skills/shuping-ziranliu/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/shuping-ziranliu/agents/openai.yaml",
+      "sha256": "5f7f1d0c3eb54d4c400db6ca814aea3944f317844b452b11a0b819e29ab5bd0c"
+    },
+    {
+      "path": "references/source-skills/shuping-ziranliu/references/竖版自然流规则.md",
+      "source": "/Users/kin/.codex/skills/shuping-ziranliu/references/竖版自然流规则.md",
+      "sha256": "0931ebefabf4d4d3ff3d7f0ad0e5c530a5216c2e384f96bbf5993b5f238edde4"
+    },
+    {
+      "path": "references/source-skills/shuping-ziranliu/references/规则参数.json",
+      "source": "/Users/kin/.codex/skills/shuping-ziranliu/references/规则参数.json",
+      "sha256": "023fcd983b2f84721649ef3e690bdfb1dfb3e6d8a2ace8aaf0e9344a3289007a"
+    },
+    {
+      "path": "references/source-skills/shuping-ziranliu/scripts/build_vertical_natural_flow.js",
+      "source": "/Users/kin/.codex/skills/shuping-ziranliu/scripts/build_vertical_natural_flow.js",
+      "sha256": "af69409b7c9901964f1ba60b46467abb81bfa07519d471e8012c59f820ea14ce"
+    },
+    {
+      "path": "references/source-skills/shuping-ziranliu/scripts/translate_body_subtitles.js",
+      "source": "/Users/kin/.codex/skills/shuping-ziranliu/scripts/translate_body_subtitles.js",
+      "sha256": "cf8ca1ea2e31b67d5c137a2338ddb9d4c2d6bbdc9e8e7decbc9598e6a3030571"
+    },
+    {
+      "path": "references/source-skills/juqing-kaitou-ai-hunjian/SKILL.md",
+      "source": "/Users/kin/.codex/skills/juqing-kaitou-ai-hunjian/SKILL.md",
+      "sha256": "4a6303d82a525b5b71d48fa21bf8742b52da3be89165dd8acb6f4f0677b1df69"
+    },
+    {
+      "path": "references/source-skills/avatar-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/avatar-qianchuan/SKILL.md",
+      "sha256": "99a81423eafc22668eb0df80fcaf1a779127cdfc320c91eec007337d4c028a0b"
+    },
+    {
+      "path": "references/source-skills/baokuan-fuke-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/baokuan-fuke-qianchuan/SKILL.md",
+      "sha256": "675b4a665ebec2ed24c33040e8c43459ef1ed8c7e0565c2fba0a1f459dba7652"
+    },
+    {
+      "path": "references/source-skills/baokuan-fuke-qianchuan/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/baokuan-fuke-qianchuan/agents/openai.yaml",
+      "sha256": "90b49a1175e953a151cead932674ff8200eff6de583d063136afe48d99064c84"
+    },
+    {
+      "path": "references/source-skills/baokuan-fuke-qianchuan/references/accepted-production-mode.md",
+      "source": "/Users/kin/.codex/skills/baokuan-fuke-qianchuan/references/accepted-production-mode.md",
+      "sha256": "c015cece12c5877142d36091a87323515627709514d355641d23c29fded810e5"
+    },
+    {
+      "path": "references/source-skills/baokuan-fuke-qianchuan/references/handoff-schema.md",
+      "source": "/Users/kin/.codex/skills/baokuan-fuke-qianchuan/references/handoff-schema.md",
+      "sha256": "79ab9b1f5a4efd7ef14fa4d8f7065859bddcc1707eeef21b290d84e042810d02"
+    },
+    {
+      "path": "references/source-skills/baokuan-fuke-qianchuan/scripts/validate_handoff.py",
+      "source": "/Users/kin/.codex/skills/baokuan-fuke-qianchuan/scripts/validate_handoff.py",
+      "sha256": "782efb29dcf8b06e6187c2069cbf96077394316571e8942308797b024365fe8c"
+    },
+    {
+      "path": "references/source-skills/juqing-kaitou-qianchuan-zhuanchang/SKILL.md",
+      "source": "/Users/kin/.codex/skills/juqing-kaitou-qianchuan-zhuanchang/SKILL.md",
+      "sha256": "3a22ba165a57ce0b47dcc7f035fa167227dba9c461a06ea4386f193d3b70129f"
+    },
+    {
+      "path": "references/source-skills/juqing-kaitou-qianchuan-zhuanchang/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/juqing-kaitou-qianchuan-zhuanchang/agents/openai.yaml",
+      "sha256": "b69f82d04a4460b0ea2b40b33537a62d905cbbc402632f53f9113cae1ef903b5"
+    },
+    {
+      "path": "references/source-skills/hengping-fixed-packaging/SKILL.md",
+      "source": "/Users/kin/.codex/skills/hengping-fixed-packaging/SKILL.md",
+      "sha256": "32a9a876b8a23f26ff49f99d33201518d714951b1121c0635dd00d54f7c95d46"
+    },
+    {
+      "path": "references/source-skills/hengping-watermark/SKILL.md",
+      "source": "/Users/kin/.codex/skills/hengping-watermark/SKILL.md",
+      "sha256": "89937bc95ae683568c6495c4aceb89654eb7863123d465116dc694dcbdec8067"
+    },
+    {
+      "path": "references/source-skills/hengping-watermark/assets/preset56-inner.json",
+      "source": "/Users/kin/.codex/skills/hengping-watermark/assets/preset56-inner.json",
+      "sha256": "f2130a4d82125611962ebd1005c8e899453c24a6f618919a40961c05c3584aae"
+    },
+    {
+      "path": "references/source-skills/hengping-watermark/assets/preset56.jpeg",
+      "source": "/Users/kin/.codex/skills/hengping-watermark/assets/preset56.jpeg",
+      "sha256": "6049e55439c2761291cd13037d940d68a53264182109cef0039c4905feba4bd2"
+    },
+    {
+      "path": "references/source-skills/hengping-watermark/assets/source.json",
+      "source": "/Users/kin/.codex/skills/hengping-watermark/assets/source.json",
+      "sha256": "442514a721b2293aa98ff2ac0eadaf9700e522230fc13e6c8c8c04b69c5846e7"
+    },
+    {
+      "path": "references/source-skills/hengping-watermark/scripts/apply.py",
+      "source": "/Users/kin/.codex/skills/hengping-watermark/scripts/apply.py",
+      "sha256": "e13533543f74913ff2f197b40173caae4239046806f0642c1d04e6b7cb7d2216"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/SKILL.md",
+      "sha256": "8bb9c09a3883d66ee8e3c21fde23ea6ab11416255bb6143a5538a9f0bb3bb7fd"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/baokuan-fuke-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/baokuan-fuke-qianchuan/SKILL.md",
+      "sha256": "dfbbd3629ec7e8b5c8e92c2dc2d123d5f092ce988a28ddab924b772cf3878785"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/baokuan-ronghe-diedai/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/baokuan-ronghe-diedai/SKILL.md",
+      "sha256": "22d6ea40b304ca91292ea424297e5642d34513a8f6327815425b2b0c52b870a0"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/douyin-copy-production-workflow-custom/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/douyin-copy-production-workflow-custom/SKILL.md",
+      "sha256": "524dd8025f6b1aa5111f4d051d47c80ebdf9bb4149f84bda34ad11a5b9236bf2"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/douyin-copy-production-workflow-custom/references/3.0-qianchuan-tts.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/douyin-copy-production-workflow-custom/references/3.0-qianchuan-tts.md",
+      "sha256": "1631576570d249c9b9a7ea53fb945fa1bc2dc445b8a743d3d20400512d11ffb1"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/huayan-ryan-copy-workflows/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/huayan-ryan-copy-workflows/SKILL.md",
+      "sha256": "737c599d97d3fcff336aac6aaa205d647fad6736bdbd7f3a5c93840169214b95"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/huayan-ryan-copy-workflows/references/3.0-qianchuan-tts.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/huayan-ryan-copy-workflows/references/3.0-qianchuan-tts.md",
+      "sha256": "2add7b3cad7cc941ddce7a85a2572a0752fd786f8e6f3a1a073a4d6ee36c3d69"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/huayan-ryan-copy-workflows/references/huayan-advanced-lanes.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/huayan-ryan-copy-workflows/references/huayan-advanced-lanes.md",
+      "sha256": "d4c116e4a6c02e1b4a6bd3111992dd29ab39c34bfe6357665d1b8a65e936c89d"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/jiepai-jianji/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/jiepai-jianji/SKILL.md",
+      "sha256": "9ce041c8f1cdef53689e05c0be41d53cbd4aecf1d2ee29a2cfdce02c8f36dc77"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/juqing-kaitou-qianchuan-zhuanchang/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/juqing-kaitou-qianchuan-zhuanchang/SKILL.md",
+      "sha256": "3eed54854d172723554a119fec1178b763407c3532d4945fe94fc3af2bba9e5f"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/qianchuan-hook-continuation/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/qianchuan-hook-continuation/SKILL.md",
+      "sha256": "e826be14006cc688f985ba2df5bcc06d93ee7fd71a1e9a8caea34dcde15ec9c3"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/shuping-bendi-hunjian/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/shuping-bendi-hunjian/SKILL.md",
+      "sha256": "1d50dc16a585f2a2a6570fb9cbc84bee3fe9cf484c507301edbc5a9a5c671fd2"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/shuping-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/shuping-qianchuan/SKILL.md",
+      "sha256": "4d634300392a2fe45739bc26926bb3fe34557ab44a6545609a7a9602091de20a"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-legacy/ziranliu-gai-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-legacy/ziranliu-gai-qianchuan/SKILL.md",
+      "sha256": "57c96f6889573a35daf05c6dd445ff2f34f9939322f275054bc5f9eddba1f3dd"
+    },
+    {
+      "path": "references/source-skills/qianchuan-copy-standard/references/risk-version.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-copy-standard/references/risk-version.md",
+      "sha256": "ef816771b158fd43f82260909f125ebabc8e2b2d35b5506e7c077d9449ec6be0"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/SKILL.md",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/SKILL.md",
+      "sha256": "759330f6bd8393b73fd7bc8f03a9e9bcd9f20dcd7260942f239a37ed1c55a3b5"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/agents/openai.yaml",
+      "sha256": "cd371d8fa44f6e41ccae4e7a815f44408413a20d6da37a656d3abe810e719305"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/instances.json",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/instances.json",
+      "sha256": "5062828c017ac9e38d3d73f16b27ea904e57b5d671b335c7b61c4ea305c5cc2f"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/scripts/generate_hybrid_xiangongyun_tts.mjs",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/scripts/generate_hybrid_xiangongyun_tts.mjs",
+      "sha256": "cfc8c79ff151f93c4815383a3a00e00c7f4f911e9f08c967275bbc93ff7ebb6e"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/scripts/generate_xiangongyun_tts.mjs",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/scripts/generate_xiangongyun_tts.mjs",
+      "sha256": "1415ffc14818008e070c67495a01622c3fd35b3efcf78d3028d4d798aff10f3a"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/scripts/qc_xiangongyun_tts.mjs",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/scripts/qc_xiangongyun_tts.mjs",
+      "sha256": "e95025ad7fdcc01e96341602085a69cd5b0e4cdfde4daa55010984f6dd218894"
+    },
+    {
+      "path": "references/source-skills/xiangongyun-tts/scripts/remove_silence_autocut_style.mjs",
+      "source": "/Users/kin/.codex/skills/xiangongyun-tts/scripts/remove_silence_autocut_style.mjs",
+      "sha256": "7cd4589493cf95cd143af3803d848e94f7940064d2f81fa637a519e50f99d73b"
+    },
+    {
+      "path": "references/source-skills/video-subtitle/SKILL.md",
+      "source": "/Users/kin/.codex/skills/video-subtitle/SKILL.md",
+      "sha256": "9e5f2ad7b857cd56d28988c9651341613f014794908755966c20432942934e8a"
+    },
+    {
+      "path": "references/source-skills/video-subtitle/pack-root.txt",
+      "source": "/Users/kin/.codex/skills/video-subtitle/pack-root.txt",
+      "sha256": "af7aeaa817d805380e19e61b2d5e7c62ddb462910619885e3cd86bfb7a9bbfdc"
+    },
+    {
+      "path": "references/source-skills/srt-aligner/SKILL.md",
+      "source": "/Users/kin/.codex/skills/srt-aligner/SKILL.md",
+      "sha256": "dfb874639a16c796398b9bca13035a9e22d085c6b51473297f3e16d8712884cb"
+    },
+    {
+      "path": "references/source-skills/srt-aligner/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/srt-aligner/agents/openai.yaml",
+      "sha256": "5344464032cfdc859371a0230e5279ddb5bff80697804d6fc00a3ac49677b35d"
+    },
+    {
+      "path": "references/source-skills/srt-aligner/references/timed-inputs.md",
+      "source": "/Users/kin/.codex/skills/srt-aligner/references/timed-inputs.md",
+      "sha256": "964e0cafcf8d007fdfb8a6d024777cac224c59757be14af4b321540da7d125e5"
+    },
+    {
+      "path": "references/source-skills/srt-aligner/scripts/align_continuous_srt.mjs",
+      "source": "/Users/kin/.codex/skills/srt-aligner/scripts/align_continuous_srt.mjs",
+      "sha256": "a5c518e3532dad71d0edaf90025ea1d8312aa23cba3ab71b47e8f1280880536e"
+    },
+    {
+      "path": "references/source-skills/srt-aligner/scripts/align_srt.mjs",
+      "source": "/Users/kin/.codex/skills/srt-aligner/scripts/align_srt.mjs",
+      "sha256": "23943e4fb363f1a75270939f91b866481ab9bc4fc2537412521265f60081f0ab"
+    },
+    {
+      "path": "references/source-skills/srt-aligner/scripts/optimize_line_breaks.mjs",
+      "source": "/Users/kin/.codex/skills/srt-aligner/scripts/optimize_line_breaks.mjs",
+      "sha256": "a7503f66a54c20493cfb561b9ca08d3977425e67959313b918d25c0f5a65f837"
+    },
+    {
+      "path": "references/source-skills/gemini-framework-compress/SKILL.md",
+      "source": "/Users/kin/.codex/skills/gemini-framework-compress/SKILL.md",
+      "sha256": "dccf1c627aff2df3bd733abe060a22b561879e384f21cf937c1b6039ba1c94d5"
+    },
+    {
+      "path": "references/source-skills/gemini-framework-compress/prompt.md",
+      "source": "/Users/kin/.codex/skills/gemini-framework-compress/prompt.md",
+      "sha256": "fd5ecd5396204adb086a41ae45e58ed2f5aa75be3f84b21f98368716d6c9d8df"
+    },
+    {
+      "path": "references/source-skills/ziranliu-gai-qianchuan/SKILL.md",
+      "source": "/Users/kin/.codex/skills/ziranliu-gai-qianchuan/SKILL.md",
+      "sha256": "a6b0867990511f603ede95e63847bb0a07e6ae87470f0ce8c0fc9e9cdde1672c"
+    },
+    {
+      "path": "references/source-skills/ziranliu-gai-qianchuan/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/ziranliu-gai-qianchuan/agents/openai.yaml",
+      "sha256": "d6ddcec74912017c03004d105d62e55a4916ef208c4a6b5fd067a9f2c59d81b6"
+    },
+    {
+      "path": "references/source-skills/duangao-youhua/SKILL.md",
+      "source": "/Users/kin/.codex/skills/duangao-youhua/SKILL.md",
+      "sha256": "70f0e6446a45805e41e796d478d1561126ceed73e8713b3dc89bc4b076066702"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/SKILL.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/SKILL.md",
+      "sha256": "a8974969b7d0d654502fcfa2c99d4d4c7951981fe903fc8ba86e0900a1244c81"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/agents/openai.yaml",
+      "sha256": "4865deb9422fc9c0e6dc0afa9f31eecc8d5ea8d885bc63d67a581dbf8969202c"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/approved-request-1205.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/approved-request-1205.md",
+      "sha256": "4387b70e2b48f6aa6285334e3fb5761ff4736f2e0579c647df4a7590fe93992e"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/calibration-1205.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/calibration-1205.md",
+      "sha256": "467d56c22a423b2135628824929e6d984d732be07ccc8a503498dae1e2397c50"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/gemini-handoff.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/gemini-handoff.md",
+      "sha256": "8d670ccbc13691b739fef72e657f70e9539a275123c22eb2a6682d52d422c299"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/prompt-template.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/prompt-template.md",
+      "sha256": "77f38ab1d7d9220435aea65853c760ea5cca0c380626065a4389d4979e307d10"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/sample-frame-a.txt",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/sample-frame-a.txt",
+      "sha256": "82794eb4556d36a80b02564509baa4dfbb5d197347134e19ef3fbed64897e362"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/sample-gemini-raw.txt",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/sample-gemini-raw.txt",
+      "sha256": "2cdaf75ee1aaf30c4953d800538fb06874437259ef7b0f0f3a7e3cbcb1788010"
+    },
+    {
+      "path": "references/source-skills/baokuan-ziranliu-ronghe/references/sample-natural-b.txt",
+      "source": "/Users/kin/.codex/skills/baokuan-ziranliu-ronghe/references/sample-natural-b.txt",
+      "sha256": "29ae687b209e901c985c3a1ed24f225079f73c48b25018c96804acd4a06d20c5"
+    },
+    {
+      "path": "references/source-skills/baokuan-ronghe-diedai/SKILL.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ronghe-diedai/SKILL.md",
+      "sha256": "0feb8cfe21b5eb0114c9856b16fcb50e3389f6e03e9c7b64e5f2d0dbab8e7c68"
+    },
+    {
+      "path": "references/source-skills/baokuan-ronghe-diedai/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/baokuan-ronghe-diedai/agents/openai.yaml",
+      "sha256": "49353d4a73b299a07d891eda5593fe1fcc443fe97191aaa272e3a5d4901edefa"
+    },
+    {
+      "path": "references/source-skills/baokuan-ronghe-diedai/references/approved-example.md",
+      "source": "/Users/kin/.codex/skills/baokuan-ronghe-diedai/references/approved-example.md",
+      "sha256": "fd7ad4cb4f3a9bcb022edc34cb652531943d1cceebd1cbb937fb6b17d8a8aa42"
+    },
+    {
+      "path": "references/source-skills/qianchuan-hook-continuation/SKILL.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-hook-continuation/SKILL.md",
+      "sha256": "456b0c813ff2bc3d7b8726058be0730d8cd607479ff4f40b36423c3c0a4e6796"
+    },
+    {
+      "path": "references/source-skills/qianchuan-hook-continuation/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/qianchuan-hook-continuation/agents/openai.yaml",
+      "sha256": "f2566ab3e9d67d3326fccc4caa31c271bb006ad08ca1736abe1f5a5f625b5618"
+    },
+    {
+      "path": "references/source-skills/qianchuan-hook-continuation/references/golden_examples.md",
+      "source": "/Users/kin/.codex/skills/qianchuan-hook-continuation/references/golden_examples.md",
+      "sha256": "e3fde0ce6ffcf48df8adadabdc7b8f784ceeac7ac2b9e1e9ffa0895c373d7292"
+    },
+    {
+      "path": "references/source-skills/humanize-copy/SKILL.md",
+      "source": "/Users/kin/.codex/skills/humanize-copy/SKILL.md",
+      "sha256": "12efcbe4cfaf172bc697610a148bb9243eafa4a4a246d5a5fde008e1ccd328e7"
+    },
+    {
+      "path": "references/source-skills/humanize-copy/agents/openai.yaml",
+      "source": "/Users/kin/.codex/skills/humanize-copy/agents/openai.yaml",
+      "sha256": "3a03eb8eea2611c24e663846fc6163dd4a97edb3585304849c535562a4958a06"
+    },
+    {
+      "path": "references/source-skills/humanize-copy/references/gary-full-corpus-dna.md",
+      "source": "/Users/kin/.codex/skills/humanize-copy/references/gary-full-corpus-dna.md",
+      "sha256": "408f08353ad79577b1a1a0d167a8ea83b9b3c42ddd8438d6290bfa33d367f6bd"
+    },
+    {
+      "path": "references/source-skills/humanize-copy/references/gary-full-corpus-sources.json",
+      "source": "/Users/kin/.codex/skills/humanize-copy/references/gary-full-corpus-sources.json",
+      "sha256": "6f3377463477bb340ecae432411140b248dee9860f5d186984b72755bc3d8779"
+    },
+    {
+      "path": "references/source-skills/humanize-copy/references/gary-voice-sources.json",
+      "source": "/Users/kin/.codex/skills/humanize-copy/references/gary-voice-sources.json",
+      "sha256": "29364c4dcd634cd110d8b375b85883f5ee6584df515a2907944f7d4a98e36cf8"
+    },
+    {
+      "path": "references/source-skills/humanize-copy/references/gary-voice.md",
+      "source": "/Users/kin/.codex/skills/humanize-copy/references/gary-voice.md",
+      "sha256": "54d0c697a6aa99c08deeb417dbde2d3d69bba67f9d80ec725daec7afac2251be"
+    }
+  ],
+  "forms": [
+    {
+      "id": "01",
+      "name": "街拍混剪",
+      "aspect": "16:9",
+      "skill": "jiepai-jianji",
+      "status": "fixed"
+    },
+    {
+      "id": "02",
+      "name": "开头库混剪",
+      "aspect": "16:9",
+      "skill": "kaitou-hunjian",
+      "status": "fixed"
+    },
+    {
+      "id": "03",
+      "name": "横屏AI混剪",
+      "aspect": "16:9",
+      "skill": "jiepai-jianji",
+      "status": "fixed"
+    },
+    {
+      "id": "04",
+      "name": "竖屏AI混剪",
+      "aspect": "9:16",
+      "skill": "jiepai-jianji",
+      "status": "fixed"
+    },
+    {
+      "id": "05",
+      "name": "竖屏AI预设混剪",
+      "aspect": "9:16",
+      "skill": "shuping-ai-yushe-hunjian",
+      "status": "fixed"
+    },
+    {
+      "id": "06",
+      "name": "竖屏真人中英混剪",
+      "aspect": "9:16",
+      "skill": "shuping-bendi-hunjian",
+      "status": "fixed"
+    },
+    {
+      "id": "07",
+      "name": "竖屏真人预设混剪",
+      "aspect": "9:16",
+      "skill": "qianchuan-shuping-hunjian",
+      "status": "fixed"
+    },
+    {
+      "id": "08",
+      "name": "竖屏自然流千川",
+      "aspect": "9:16",
+      "skill": "shuping-qianchuan",
+      "status": "fixed"
+    },
+    {
+      "id": "09",
+      "name": "横屏自然流千川",
+      "aspect": "16:9",
+      "skill": "jiepai-jianji",
+      "status": "fixed"
+    },
+    {
+      "id": "10",
+      "name": "剧情开头AI混剪",
+      "aspect": "16:9",
+      "skill": "juqing-kaitou-ai-hunjian",
+      "status": "available"
+    },
+    {
+      "id": "11",
+      "name": "数字人千川",
+      "aspect": "按指定",
+      "skill": "avatar-qianchuan",
+      "status": "prototype"
+    }
+  ]
+}

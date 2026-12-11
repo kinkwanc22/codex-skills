@@ -1,0 +1,20 @@
+{
+  "preset_name": "我的预设56",
+  "captured": "2026-11-23",
+  "source": "/Users/kin/Movies/JianyingPro/User Data/Presets/Combination/Presets/我的预设56",
+  "duration_us": 297733333,
+  "fonts": [
+    {
+      "name": "一笔壹画潮黑体.ttf",
+      "original": "/Users/kin/Movies/JianyingPro/User Data/Cache/effect/74696981/97a3a570222328a8dd97b3921d3716bd/一笔壹画潮黑体.ttf",
+      "backup": "/Users/kin/Documents/Codex/shared_state/horizontal_watermark56/fonts/一笔壹画潮黑体.ttf",
+      "sha256": "1fb1d4ff95a9f7c3e67798d21aa8923eeab3d8d6559e754e49fb53956f09acc1"
+    },
+    {
+      "name": "SourceHanSerifCN-Bold.otf",
+      "original": "/Users/kin/Movies/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "backup": "/Users/kin/Documents/Codex/shared_state/horizontal_watermark56/fonts/SourceHanSerifCN-Bold.otf",
+      "sha256": "04cd127eef790a7bf1b6320586cbd8282a520005f0fcde7296b6612c4c0a6468"
+    }
+  ]
+}
