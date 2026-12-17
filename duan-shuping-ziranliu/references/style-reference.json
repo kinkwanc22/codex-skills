@@ -1,9 +1,9 @@
 {
   "source": {
-    "path": "/Users/kin/Movies/JianyingPro/User Data/Projects/com.lveditor.draft/竖屏自然流｜女主030｜引导女人心甘情愿付出_1.4｜20261208｜女主：030_黑色背心短裙_高挑长腿/Timelines/5399decd5463406ba4dd6e18330f55c5/template.json",
-    "sha256": "dadf734fc51e16692e5add8ced4127a17664a75340ab3bc47c13e8589deb128a"
+    "path": "/Users/kin/Movies/JianyingPro/User Data/Projects/com.lveditor.draft/短竖屏自然流｜女主099｜基因吸引四大全新引擎_Gary1.2｜20261217｜女主：099_米白/Timelines/1AB1F5A6-5C0A-4F80-BC43-AE255C26EE7E/template.json",
+    "sha256": "e1e351a284e5bbeb1a82ff642df1887b63b7f0008c196cba78d1796556b644e9"
   },
-  "warning": "Style prototypes only. Remap IDs and resolve resources; do not modify the source draft.",
+  "warning": "Style and layout reference. Use the new draft’s own narration, subtitles and media. Relative legacy effect resources resolve against previous_source.",
   "canvas": {
     "height": 1920,
     "ratio": "original",
@@ -1906,8 +1906,8 @@
         "clip": {
           "rotation": 0,
           "transform": {
-            "y": 0.418823529411765,
-            "x": 0.745594493514823
+            "y": 0.489336349924586,
+            "x": 0.72286722078755
           },
           "rotation3d": [],
           "scale": {
@@ -2082,8 +2082,8 @@
         "clip": {
           "rotation": 0,
           "transform": {
-            "y": 0.421176470588235,
-            "x": 0.306263949581769
+            "y": 0.475663650075415,
+            "x": 0.289218495036315
           },
           "rotation3d": [],
           "scale": {
@@ -2353,7 +2353,7 @@
         "clip": {
           "rotation": 0,
           "transform": {
-            "y": 0.628235294117647,
+            "y": 0.657081447963801,
             "x": 0
           },
           "rotation3d": [],
@@ -2452,7 +2452,7 @@
           "background_color": "#000000",
           "shadow_color": "",
           "font_path": "/Users/kin/Movies/JianyingPro/User Data/Projects/com.lveditor.draft/竖屏自然流｜女主030｜引导女人心甘情愿付出_1.4｜20261208｜女主：030_黑色背心短裙_高挑长腿/Resources/vertical_natural_flow/04_俪金黑.TTF",
-          "content": "{\"styles\":[{\"fill\":{\"content\":{\"solid\":{\"color\":[1,1,1]},\"render_type\":\"solid\"}},\"range\":[0,25],\"strokes\":[{\"width\":0.079999998211860657,\"mode\":0,\"content\":{\"solid\":{\"color\":[0,0,0]},\"render_type\":\"solid\"}}],\"useLetterColor\":true,\"size\":15,\"font\":{\"path\":\"/Users/kin/Movies/JianyingPro/User Data/Cache/effect/6740499317733200388/4ef7d2eb7cdfcff226f086008045131a/俪金黑.TTF\",\"id\":\"6740499317733200388\"}}],\"text\":\"引导她心甘情愿付出\\n三步暗黑操作\\n引导投入机制剖析\"}",
+          "content": "{\"styles\":[{\"fill\":{\"content\":{\"solid\":{\"color\":[1,1,1]},\"render_type\":\"solid\"}},\"range\":[0,18],\"strokes\":[{\"width\":0.07999999821186066,\"mode\":0,\"content\":{\"solid\":{\"color\":[0,0,0]},\"render_type\":\"solid\"}}],\"useLetterColor\":true,\"size\":15,\"font\":{\"path\":\"/Users/kin/Movies/JianyingPro/User Data/Cache/effect/6740499317733200388/4ef7d2eb7cdfcff226f086008045131a/俪金黑.TTF\",\"id\":\"6740499317733200388\"}}],\"text\":\"基因吸引四大引擎\\n雄性魅力和关系推进\"}",
           "is_words_linear": false,
           "lyrics_template": {
             "panel": "",
@@ -2571,7 +2571,7 @@
           "text_typesetting_paths_file": "",
           "single_char_bg_round_radius": 0.3,
           "font_id": "",
-          "translate_original_text": "引导她心甘情愿付出\n三步建立双向投入\n关系互动机制剖析",
+          "translate_original_text": "基因吸引四大引擎\n雄性魅力和关系推进",
           "combo_info": {
             "text_templates": []
           },
@@ -2624,7 +2624,7 @@
         "clip": {
           "rotation": 0,
           "transform": {
-            "y": 0.985104531049728,
+            "y": 0.914591710536907,
             "x": 0
           },
           "rotation3d": [],
@@ -3057,6 +3057,199 @@
           }
         }
       ]
+    }
+  },
+  "previous_source": {
+    "path": "/Users/kin/Movies/JianyingPro/User Data/Projects/com.lveditor.draft/竖屏自然流｜女主030｜引导女人心甘情愿付出_1.4｜20261208｜女主：030_黑色背心短裙_高挑长腿/Timelines/5399decd5463406ba4dd6e18330f55c5/template.json",
+    "sha256": "dadf734fc51e16692e5add8ced4127a17664a75340ab3bc47c13e8589deb128a"
+  },
+  "asset_reference_root": "/Users/kin/Movies/JianyingPro/User Data/Projects/com.lveditor.draft/竖屏自然流｜女主030｜引导女人心甘情愿付出_1.4｜20261208｜女主：030_黑色背心短裙_高挑长腿",
+  "layout_099": {
+    "freeze_lead_frames": 13,
+    "title_lines": 2,
+    "reference_last_frame_source_us": 4900000
+  },
+  "draft_shell": {
+    "mixed_track_mode_on": false,
+    "path": "",
+    "source": "default",
+    "keyframe_graph_list": [],
+    "is_drop_frame_timecode": false,
+    "color_space": 0,
+    "canvas_config": {
+      "height": 1920,
+      "ratio": "original",
+      "width": 1080
+    },
+    "relationships": [],
+    "last_modified_platform": {
+      "app_version": "11.9.3",
+      "os_version": "26.5.1",
+      "os": "mac",
+      "app_source": "lv",
+      "app_id": 3704
+    },
+    "free_render_index_mode_on": false,
+    "new_version": "125.0.0",
+    "draft_type": "video",
+    "keyframes": {
+      "handwrites": [],
+      "videos": [],
+      "effects": [],
+      "audios": [],
+      "adjusts": [],
+      "filters": [],
+      "stickers": [],
+      "texts": []
+    },
+    "platform": {
+      "app_version": "5.9.0",
+      "os_version": "26.5.1",
+      "os": "windows",
+      "app_source": "lv",
+      "app_id": 3704
+    },
+    "smart_ads_info": {
+      "page_from": "",
+      "routine": "",
+      "draft_url": ""
+    },
+    "uneven_animation_template_info": {
+      "order": "",
+      "sub_template_info_list": [],
+      "content": "",
+      "composition": ""
+    },
+    "lyrics_effects": [],
+    "render_index_track_mode_on": false,
+    "fps": 30,
+    "config": {
+      "use_float_render": false,
+      "adjust_max_index": 1,
+      "multi_language_list": [],
+      "maintrack_adsorb": true,
+      "extract_audio_last_index": 1,
+      "lyrics_recognition_id": "",
+      "system_font_list": [],
+      "sticker_max_index": 1,
+      "multi_language_mode": "none",
+      "material_save_mode": 0,
+      "hdr_vivid": false,
+      "combination_max_index": 1,
+      "attachment_info": [],
+      "video_mute": false,
+      "multi_language_main": "none",
+      "multi_language_current": "none",
+      "subtitle_sync": false,
+      "lyrics_sync": true,
+      "voice_change_sync": false,
+      "lyrics_taskinfo": [],
+      "subtitle_taskinfo": [],
+      "record_audio_last_index": 1,
+      "subtitle_recognition_id": "",
+      "original_sound_last_index": 1
+    },
+    "version": 360000,
+    "function_assistant_info": {
+      "color_correction_fixed": false,
+      "auto_caption": false,
+      "enhande_voice": false,
+      "auto_adjust_fixed": false,
+      "fixed_rec_applied": false,
+      "retouch_segid_list": [],
+      "retouch": false,
+      "enhande_voice_fixed": false,
+      "enhance_quality_segid_list": [],
+      "deflicker_segid_list": [],
+      "auto_caption_template_id": "",
+      "color_correction": false,
+      "caption_opt": false,
+      "audio_noise_segid_list": [],
+      "auto_caption_segid_list": [],
+      "normalize_loudness_fixed": false,
+      "normalize_loudness_segid_list": [],
+      "eye_correction": false,
+      "smart_segid_list": [],
+      "auto_adjust_fixed_value": 50,
+      "normalize_loudness_audio_denoise_segid_list": [],
+      "video_noise_segid_list": [],
+      "eye_correction_segid_list": [],
+      "retouch_fixed": false,
+      "auto_adjust_segid_list": [],
+      "enhance_voice_segid_list": [],
+      "fps": {
+        "den": 1,
+        "num": 0
+      },
+      "caption_opt_segid_list": [],
+      "color_correction_segid_list": [],
+      "smooth_slow_motion_fixed": false,
+      "enhance_quality_fixed": false,
+      "smart_rec_applied": false,
+      "auto_adjust": false,
+      "color_correction_fixed_value": 50,
+      "normalize_loudness": false,
+      "smooth_slow_motion": false,
+      "enhance_quality": false
+    },
+    "static_cover_image_path": "",
+    "materials": {
+      "audio_fades": [],
+      "images": [],
+      "beats": [],
+      "speeds": [],
+      "common_mask": [],
+      "time_marks": [],
+      "video_radius": [],
+      "green_screens": [],
+      "video_shadows": [],
+      "multi_language_refs": [],
+      "plugin_effects": [],
+      "audios": [],
+      "smart_relights": [],
+      "vocal_beautifys": [],
+      "vocal_separations": [],
+      "hsl": [],
+      "audio_track_indexes": [],
+      "videos": [],
+      "tail_leaders": [],
+      "video_strokes": [],
+      "audio_effects": [],
+      "realtime_denoises": [],
+      "smart_crops": [],
+      "texts": [],
+      "digital_human_model_dressing": [],
+      "hsl_curves": [],
+      "video_effects": [],
+      "material_colors": [],
+      "manual_beautys": [],
+      "sound_channel_mappings": [],
+      "material_animations": [],
+      "color_curves": [],
+      "ai_text_effects": [],
+      "audio_pannings": [],
+      "shapes": [],
+      "ai_translates": [],
+      "video_trackings": [],
+      "manual_deformations": [],
+      "flowers": [],
+      "stickers": [],
+      "placeholder_infos": [],
+      "chromas": [],
+      "audio_pitch_shifts": [],
+      "ai_generate_holders": [],
+      "text_templates": [],
+      "drafts": [],
+      "digital_humans": [],
+      "effects": [],
+      "handwrites": [],
+      "audio_balances": [],
+      "log_color_wheels": [],
+      "primary_color_wheels": [],
+      "canvases": [],
+      "loudnesses": [],
+      "transitions": [],
+      "placeholders": []
     }
   }
 }
