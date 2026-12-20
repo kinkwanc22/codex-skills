@@ -1,9 +1,22 @@
 ---
 name: jiepai-jianji
-description: Local street-shot and 自然流千川 editing workflow for Chinese narration videos and Jianying drafts. Use when the user asks for 街拍剪辑, 自然流千川, 街拍素材随机剪辑, 口播音频配素材, 按句尾切换素材, 静音点切换素材, 逐字对齐剪视频, 剪映街拍草稿, or wants to turn a video-material folder plus narration audio plus script/docx into a 16:9 horizontal 30fps video.
+description: Local street-shot and 自然流千川 editing workflow for Chinese narration videos and Jianying drafts. Use when the user asks for 街拍混剪动效版, 街拍剪辑, 自然流千川, 街拍素材随机剪辑, 口播音频配素材, 按句尾切换素材, 静音点切换素材, 逐字对齐剪视频, 剪映街拍草稿, or wants to turn a video-material folder plus narration audio plus script/docx into a 16:9 horizontal 30fps video.
 ---
 
 # 街拍剪辑
+
+## 男性千川街拍混剪动效版（2026-12-20 用户定稿）
+
+仅在制作男性千川「街拍混剪动效版」时优先执行本节，覆盖下文普通街拍的片头、包装、水印和帧率默认值。普通街拍、横屏自然流和女客流程各自保持原规则。
+
+1. 按本条实际口播和片头确定动效首帧 F（从 0 计）。有同稿横屏自然流动效版时，与其定格起笔帧同步。首镜时长、镜头数和 F 均随稿确定。
+2. 第 0 至 F−1 帧全部用去水印开头库，单段不足就接其他合适片段。库内可叠化，禁止提前混入街拍。优先近期入库、衣着保守、视角自然且贴合文案情绪的镜头，避开露胸、敏感特写和低角度跟拍。
+3. 从 F 帧切入街拍，同时开始动效。街拍持续播放、正常换镜，不定格、不切静图。动效连续至片尾，不能中途消失再回到底片。
+4. 沿用 1920×1080、60 fps、口播配乐和 4 秒一轮呼吸暗角。先拼好无字幕、无标题、无品牌包装及浮动水印的底片，再走「动效 1 千川用」顺笔版。回传后只做一次 0.9 秒柔和入场，最后加白色研宋字幕。
+5. 核对成片前 F 帧均来自开头库，首个街拍画面与动效起笔同帧，余下动态背景和动效覆盖至尾帧。确认音画同步、字幕完整及 60 帧输出。
+
+对照《颜值天花板与情绪波动》04，工程 wave6_1220 的 T/final_plan.json 和 04_boundary.json。样片前三段共 524 帧（约 8.73 秒），仅作对照，勿固定套用。
+
 
 ## 横屏完整包装统一（用户2026-12-02）
 
