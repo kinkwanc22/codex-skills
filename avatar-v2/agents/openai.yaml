@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字人 2 版"
+  short_description: "Gary 竖屏音频驱动数字人开头，正文单图、中文字幕与恒速微留白手绘"
+  default_prompt: "用 $avatar-v2 按数字人 2 版制作这篇文稿的独立剪映草稿。"
