@@ -1,0 +1,4 @@
+interface:
+  display_name: "街拍意识流混剪"
+  short_description: "男性千川开头库人物特写接纯街拍，轻运镜、短叠化和四栏中央水印"
+  default_prompt: "用 $jiepai-yishiliu-hunjian 按街拍意识流混剪定稿制作一条无字幕横屏成片。"
