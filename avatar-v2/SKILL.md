@@ -53,6 +53,12 @@ scripts/render_flow.py 已自动加载 scripts/scene_icons.py。新稿先按每�
 - 关系进退用 相互吸引 `magnet`、保持距离 `space`、主动靠近 `closer`、逐渐疏远 `drift`、建立信任 `trust`、放下防备 `unlock`。
 - 判断选择用 两种选择 `fork_path`、观察细节 `lens`、筛选标准 `filters`、方向感 `compass`、契合度 `puzzle`、打破预期 `surprise`。
 - 成长投入用 时间投入 `invest`、消费成本 `wallet`、慢慢成长 `seedling`、能量消耗 `battery`、自我价值 `crown`、突破瓶颈 `summit`。
+- 初次认识用 挥手招呼 `hello_wave`、互留联系 `exchange`、四目相对 `eye_contact`、朋友介绍 `mutual_friend`、扫码添加 `scan_code`、打破冷场 `icebreaker`。
+- 约会安排用 临时改约 `reschedule`、取消见面 `missed_date`、打车赴约 `taxi_ride`、餐厅订位 `reservation`、匆忙赶来 `late_arrival`、分摊账单 `split_bill`。
+- 相处细节用 共撑一把伞 `umbrella_pair`、分享耳机 `share_music`、合影留念 `photo_together`、碰杯庆祝 `toast`、一起做饭 `cook_meal`、到家报平安 `home_safe`。
+- 情绪反应用 害羞脸红 `blush`、偷偷观察 `side_glance`、无奈叹气 `sigh`、突然惊讶 `surprised`、压着火气 `angry`、委屈落泪 `tears`。
+- 沟通分歧用 打断对话 `interrupt`、认真倾听 `listen`、理解偏差 `misread`、先缓一缓 `cool_off`、和好如初 `make_peace`、兑现承诺 `promise`。
+- 个人生活用 健身训练 `workout`、工作事业 `career`、整理形象 `self_care`、独自旅行 `travel`、好好睡觉 `sleep`、存钱规划 `save_money`。
 
 ## 验收基准与执行
 
