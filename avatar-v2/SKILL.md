@@ -59,6 +59,12 @@ scripts/render_flow.py 已自动加载 scripts/scene_icons.py。新稿先按每�
 - 情绪反应用 害羞脸红 `blush`、偷偷观察 `side_glance`、无奈叹气 `sigh`、突然惊讶 `surprised`、压着火气 `angry`、委屈落泪 `tears`。
 - 沟通分歧用 打断对话 `interrupt`、认真倾听 `listen`、理解偏差 `misread`、先缓一缓 `cool_off`、和好如初 `make_peace`、兑现承诺 `promise`。
 - 个人生活用 健身训练 `workout`、工作事业 `career`、整理形象 `self_care`、独自旅行 `travel`、好好睡觉 `sleep`、存钱规划 `save_money`。
+- 线上社交用 发朋友圈 `post_photo`、给动态点赞 `like_post`、发好友申请 `add_friend`、取消关注 `unfollow`、视频通话 `video_call`、收藏备用 `save_post`。
+- 肢体语言用 抱起双臂 `arms_folded`、耸肩摊手 `shrug`、击掌庆祝 `high_five`、倾身倾听 `lean_in`、转身离开 `turn_away`、并肩坐下 `sit_close`。
+- 相遇地点用 书店偶遇 `library`、公园长椅 `park`、逛街购物 `shopfront`、现场演出 `concert`、电梯碰面 `office_lift`、夜市小吃 `night_market`。
+- 长期相处用 异地相处 `long_distance`、纪念日 `anniversary`、一起搬家 `moving_in`、分担家务 `chores`、共同规划 `joint_plan`、确定关系 `commitment`。
+- 心理变化用 理想化滤镜 `rose_glasses`、情绪起伏 `rollercoaster`、陷入循环 `loop_thought`、认知盲区 `blindspot`、心理压力 `pressure`、放下执念 `let_go`。
+- 生活节奏用 清晨问候 `morning`、深夜独处 `midnight`、加班忙碌 `overtime`、专注当下 `focus_mode`、放慢节奏 `slow_down`、重新开始 `restart`。
 
 ## 验收基准与执行
 
