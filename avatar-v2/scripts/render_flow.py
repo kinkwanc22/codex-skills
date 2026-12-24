@@ -75,6 +75,8 @@ def sweat(u):
  i.ring(0,0,42);i.dot(-15,-8,3);i.dot(15,-8,3);i.stroke([(-14,17),(0,8,14,17)])
  i.stroke([(35,-48),(14,-19,48,-14,35,-48)],i.R,4)
 i.icons.update(calendar=calendar,gift=gift,sweat=sweat)
+from scene_icons import install
+install(i)
 i.setup(p,src/'图案.json')
 masks=[s.Paint(Shader=s.GradientShader.MakeLinear([(0,0),dest],[0x00ffffff,0xffffffff,0xffffffff,0x00ffffff],[0,.035,.965,1]),BlendMode=s.BlendMode.kDstIn) for dest in [(900,0),(0,580)]]
 def render(n):

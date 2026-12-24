@@ -41,6 +41,19 @@ apply('drawing', drawing_seg)
 
 交付前核对所有字幕段的字体资源、字号、缩放和位置，抽看开头、B、H、正文和结尾，确认三行标题与标记不重叠、正文字幕下方留出手绘空间。
 
+## 口播配图
+
+scripts/render_flow.py 已自动加载 scripts/scene_icons.py。新稿先按每个语义段的动作、场景、情绪挑图，结合既有图标和原生人物。相邻节点避免重复同一图形，同一主题用不同侧面推进。例如从发消息到对方迟迟未回，再到停止追问，可依次用 typing、no_reply、muted。不要机械轮播或加密原来的节点。保留主笔、红线、摄像机与字幕布局。新增图形自身按路径长度逐笔显现，红色细节轻微律动。
+
+图案.json 每项如 `["table_talk", 12.4, 520, 300, 1.0, -4]`，依次为键名、相对 H 的秒数、画布世界坐标 X 和 Y、缩放、角度。根据相机轨迹选位，避开文字与连线，留足绘制时间。新增图标放在图案层，不写入 main。大场景和复杂手势仍用主分镜绘制。
+
+- 聊天互动用 正在输入 `typing`、已读回执 `seen`、等回复 `no_reply`、语音消息 `voice_note`、撤回消息 `recall`、暂停联系 `muted`。
+- 见面约会用 隔桌聊天 `table_talk`、咖啡约会 `coffee_date`、相约地点 `meet_pin`、并肩散步 `walk_pair`、看电影 `movie_night`、鲜花邀约 `bouquet`。
+- 情绪变化用 心动 `heartbeat`、关系降温 `cooling`、怦然一瞬 `spark`、表面情绪 `mask_face`、反复内耗 `overthink`、失落 `broken_heart`。
+- 关系进退用 相互吸引 `magnet`、保持距离 `space`、主动靠近 `closer`、逐渐疏远 `drift`、建立信任 `trust`、放下防备 `unlock`。
+- 判断选择用 两种选择 `fork_path`、观察细节 `lens`、筛选标准 `filters`、方向感 `compass`、契合度 `puzzle`、打破预期 `surprise`。
+- 成长投入用 时间投入 `invest`、消费成本 `wallet`、慢慢成长 `seedling`、能量消耗 `battery`、自我价值 `crown`、突破瓶颈 `summit`。
+
 ## 验收基准与执行
 
 - 验收工程 /Users/kin/Movies/CodexWork/avatar_v2_dark5_1224/flow_test，参照其中的 五大暗黑法则｜纵横顺笔手绘测试.mp4、draw.py、adapt.py、分镜.json、图案.json、preview.sh。不要运行原工程覆盖文件。相邻 trial_lower 是被否决的旧版。
