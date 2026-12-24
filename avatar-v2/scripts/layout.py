@@ -11,7 +11,7 @@ LAYOUT = {
     'edition': (266, 758, .66, 15, HEI),
     'opening': (0, 0, 1, 9, SONG),
     'body': (0, -381, 1, 8, SONG),
-    'drawing': (0, -757, .80, None, None),
+    'drawing': (0, -1224, 1, None, None),
 }
 
 
@@ -34,6 +34,17 @@ def apply(role, segment, material=None, donor=None):
             entry.update(path=source['font_path'], id=material['id'])
         for style in content['styles']:
             style.update(size=size, font={'id': font, 'path': source['font_path']})
+        if role in ('opening', 'body'):
+            # Keep the verified YanSong shadow instead of legacy body outlines.
+            native = json.loads(source['content'])['styles'][0]
+            for key, value in source.items():
+                if key.startswith('shadow_') or key == 'has_shadow':
+                    material[key] = deepcopy(value)
+            for style in content['styles']:
+                style['strokes'] = []
+                if 'shadows' in native:
+                    style['shadows'] = deepcopy(native['shadows'])
+            material['border_width'] = 0
         material.update(font_size=size, alignment=1, content=json.dumps(content, ensure_ascii=False))
     segment['clip'].update(transform={'x': x/1080, 'y': y/1920}, scale={'x': scale, 'y': scale})
 
