@@ -93,6 +93,13 @@ if sys.argv[1]=='test':
 else:
  start,end=map(int,sys.argv[1:])
  assert 0<=start<end<=N
- with sp.Popen(['ffmpeg','-v','error','-nostdin','-n','-f','rawvideo','-pix_fmt','rgba','-s','900x580','-framerate','60','-i','-','-c:v','prores_ks','-profile:v','4','-threads','2','-pix_fmt','yuva444p10le',str(d/(str(start)+'.mov'))],stdin=sp.PIPE) as proc:
+ # Keep the tested premultiplied alpha, publish only a completed file.
+ target=d/(str(start)+'.mov')
+ tmp=d/(str(start)+'.partial.mov')
+ if target.exists():raise FileExistsError(target)
+ with sp.Popen(['ffmpeg','-v','error','-nostdin','-n','-f','rawvideo','-pix_fmt','rgba','-s','900x580','-framerate','60','-i','-','-an','-vf','format=bgra','-c:v','hevc_videotoolbox','-q:v','50','-alpha_quality','0.55','-tag:v','hvc1','-pix_fmt','bgra',str(tmp)],stdin=sp.PIPE) as proc:
   for n in range(start,end):proc.stdin.write(render(n).toarray(colorType=s.kRGBA_8888_ColorType,alphaType=s.kPremul_AlphaType).tobytes())
- assert not proc.returncode
+ if proc.returncode:raise RuntimeError('HEVC alpha encode failed')
+ sp.run(['swift',str(Path(__file__).resolve().with_name('verify_alpha.swift')),str(tmp),str(end-start)],check=True)
+ os.link(tmp,target)
+ tmp.unlink()
