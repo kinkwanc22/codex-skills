@@ -11,7 +11,18 @@ p=src/'分镜.json'
 edit=json.loads((d/'edit.json').read_text())
 N=edit['total_frames']
 assert isinstance(N,int) and N>0
-plan=json.load(open(p));plan['art_rect']=[0,0,900,580]
+plan=json.load(open(p))
+continuous=plan.get('continuous',True)
+if continuous:
+ # A render interval is only an encoding window. All motion uses global time.
+ assert plan['camera'][0][0]==0 and plan['camera'][-1][0]>=N/60
+ assert plan['pullback']>N/60 and not plan['icons']
+ assert all(a[2]<b[2] for a,b in zip(plan['camera'],plan['camera'][1:]))
+ assert all(op[0] in ('write','link') for op in plan['main'])
+ assert abs(plan['main'][0][1])<1e-6 and abs(plan['main'][-1][2]-N/60)<1e-6
+ left,right=(0,N) if sys.argv[1]=='test' else map(int,sys.argv[1:])
+ start_track=max(0,left-32);end_track=min(N,right+32)
+plan['art_rect']=[0,0,900,580]
 words=edit['words']
 notes=edit['notes']
 import functools
@@ -61,6 +72,17 @@ for mod in (b,i):
  code=code.replace('  old=q.tip','  m.fade=tone(t,b)\n  old=q.tip').replace(' for effect in effects:', ' m.fade=1\n for effect in effects:').replace('m.fade=h;m.fxs','m.fade=h*tone(t,end);m.fxs')
  mod.qscale=lambda t:q.sm((t-plan['pullback'])/2.65)
  code=code.replace("  old=q.tip","  old=q.tip")
+ if continuous:
+  if mod is b:
+   mod.track0=start_track;mod.track1=end_track
+   code=code.replace('range(round(end*60))','range(track0,track1)').replace('track[round(t*60)]','track[round(t*60)-track0]')
+   code=code.replace(' for i,(a,b,k,d) in enumerate(ev[:limit]):', ' for i in [max(0,min(limit-1,int(np.searchsorted(clock,t,side="right"))-1))]:\n  a,b,k,d=ev[i]')
+   code=code.replace('  raw=np.array([positions','  global clock\n  clock=np.array([row[0] for row in ev[:limit]])\n  raw=np.array([positions')
+   code=code.replace(' for i,(a,b,k,data) in enumerate(ev):',' for i in visible(t):\n  a,b,k,data=ev[i]')
+   code=code.replace('450+(tx-x)*z,342+(ty-y)*z','450+(tx-x)*z,324+(ty-y)*z')
+  else:
+   code=code.replace(' for kind,*args in events:', ' for kind,*args in active_art(t):')
+   code=code.replace('return np.asarray(aux.makeImageSnapshot()).tobytes()','return None')
  exec(compile(code,mod.__file__,'exec'),mod.__dict__)
 scene=b.Scene(plan,900,580,0,N/60)
 def calendar(u):
@@ -78,6 +100,32 @@ i.icons.update(calendar=calendar,gift=gift,sweat=sweat)
 from scene_icons import install
 install(i)
 i.setup(p,src/'图案.json')
+if continuous:
+ from itertools import chain
+ # Restrict drawing to objects whose world-space bounds can reach this view.
+ # The row index is shared across chunks, including pre-existing annotations.
+ def buckets(rows):
+  out={}
+  for idx,op in enumerate(rows):
+   if op[0]=='link':
+    ys=[point[1] for point in op[3]]
+   else:ys=[op[4]]
+   for k in range(int(min(ys)//512),int(max(ys)//512)+1):
+    out.setdefault(k,[]).append(idx)
+  return out
+ objects=buckets(b.ops)
+ art_rows={}
+ for item in i.events:art_rows.setdefault(int(item[3]//512),[]).append(item)
+ @functools.lru_cache(64)
+ def region(k):
+  ids=range(k-2,k+3)
+  return sorted(set(chain.from_iterable(objects.get(j,[]) for j in ids))),sorted(chain.from_iterable(art_rows.get(j,[]) for j in ids),key=lambda x:x[1])
+ @functools.lru_cache(4)
+ def view(t):
+  x,y,z=b.cam(t)
+  return region(int(y//512))
+ b.visible=lambda t:view(t)[0]
+ i.active_art=lambda t:(event for event in view(t)[1] if event[1]<=t)
 masks=[s.Paint(Shader=s.GradientShader.MakeLinear([(0,0),dest],[0x00ffffff,0xffffffff,0xffffffff,0x00ffffff],[0,.035,.965,1]),BlendMode=s.BlendMode.kDstIn) for dest in [(900,0),(0,580)]]
 def render(n):
  c=scene.canvas.getCanvas();c.clear(0)
