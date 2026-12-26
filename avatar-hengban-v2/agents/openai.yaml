@@ -1,0 +1,4 @@
+interface:
+  display_name: "横屏数字人 2 版"
+  short_description: "横屏数字人直入单图与中文字幕，使用第一版笔尖修正全屏手绘"
+  default_prompt: "用 $avatar-hengban-v2 把这篇文稿制作成横屏数字人 2 版，交付独立剪映草稿。"
