@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆单蛙预补偿"
+  short_description: "按已定版的 V2.2 参数批量处理视频或文件夹，保留原始视频流"
+  default_prompt: "使用 $baodanwa-yubuchang 对给定视频或文件夹做爆单蛙预补偿。"
